@@ -52,11 +52,11 @@ export function layout(site: SiteInfo, page: Page): string {
   const foot = app
     ? `<footer class="site"><div class="wrap">
 <span>&copy; ${year} ${SITE_NAME}. Not affiliated with Valve Corporation.</span>
-<nav aria-label="Footer"><a href="/privacy">Privacy</a></nav>
+<nav aria-label="Footer"><a href="https://skinapi.skinvaults.online/">SkinAPI: CS2 skin price API</a> &middot; <a href="/privacy">Privacy</a></nav>
 </div></footer>`
     : `<footer class="site"><div class="wrap">
 <span>&copy; ${year} ${SITE_NAME}</span>
-<nav aria-label="Footer"><a href="/privacy">Privacy</a> &middot; <a href="/owner">Owner login</a>${site.discordInviteUrl ? ` &middot; <a href="${esc(site.discordInviteUrl)}" rel="noopener">Discord</a>` : ""}</nav>
+<nav aria-label="Footer"><a href="https://skinapi.skinvaults.online/">SkinAPI: CS2 skin price API</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/owner">Owner login</a>${site.discordInviteUrl ? ` &middot; <a href="${esc(site.discordInviteUrl)}" rel="noopener">Discord</a>` : ""}</nav>
 </div></footer>`;
   const preload = app
     ? `<link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>`
